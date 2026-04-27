@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6750A4</color>
+    <color name="purple_secondary">#958DA5</color>
+    <color name="dark_background">#0D0D0D</color>
+    <color name="dark_surface">#1A1A2E</color>
+    <color name="dark_card">#16213E</color>
+    <color name="accent_blue">#0F3460</color>
+    <color name="accent_red">#E94560</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#B0B0B0</color>
+</resources>
